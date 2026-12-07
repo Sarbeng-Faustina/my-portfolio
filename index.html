@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarbeng Faustina| Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Introduces the portfolio owner and their professional tagline. -->
+    <header>
+        <h1>ADJOA LUNA</h1>
+        <p>Curious creator building thoughtful digital experiences.</p>
+    </header>
+
+    <!-- Provides in-page links to each main portfolio section. -->
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Shares a short introduction and a profile image. -->
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="IMG_1215.PNG"
+                 alt="Picture of me">
+            <p>Hello! I’m Sarbeng Faustina, a creative problem-solver who enjoys turning ideas into useful, welcoming experiences.</p>
+            <p>I like learning how things work, collaborating with others, and paying attention to the details that make a project clear and easy to use.</p>
+            <p>When I’m not working on a new idea, I’m exploring new places, reading, or practicing a skill I’ve recently learned.</p>
+        </section>
+
+        <!-- Lists the skills and tools the portfolio owner is developing. -->
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Clear communication and collaboration</li>
+                <li>Research and problem-solving</li>
+                <li>HTML and accessible content structure</li>
+                <li>Planning and project organization</li>
+            </ul>
+        </section>
+
+        <!-- Highlights three sample projects and links to their details. -->
+        <section id="projects">
+            <h2>Projects</h2>
+            <article>
+                <h3>Community Garden Guide</h3>
+                <p>A beginner-friendly guide that helps neighbors plan, plant, and care for a shared garden.</p>
+                <p><a href="https://example.com/community-garden">View the Community Garden Guide</a></p>
+            </article>
+            <article>
+                <h3>E-Commerce</h3>
+                <p>That was my first project on UL Interface.</p>
+                <p><a href="https://example.com/reading-log">View the Personal Reading Log</a></p>
+            </article>
+            <article>
+                <h3>Hospital Booking Management</h3>
+                <p>A system that solve the time wasting at hospitals.</p>
+                <p><a href="https://example.com/events-calendar">View the Neighborhood Events Calendar</a></p>
+            </article>
+        </section>
+
+        <!-- Summarizes education in a simple, accessible table. -->
+        <section id="education">
+            <h2>Education</h2>
+            <div class="table-scroll" tabindex="0" aria-label="Education details; scroll horizontally to view all columns">
+                <table>
+                    <caption>Education and learning</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Program</th>
+                            <th scope="col">Institution</th>
+                            <th scope="col">Year</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>BSC Information Technology Education</td>
+                            <td>UNIVERSITY OF SKILLS TRAINING AND ENTERPRENURIALSHIP DEVELOPMENT</td>
+                            <td>2024</td>
+                        </tr>
+                        <tr>
+                            <td>Independent Learning</td>
+                            <td>Courses and personal projects</td>
+                            <td>Ongoing</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Gives visitors a form for sending a message. -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <form action="mailto:sarbengfaustina11@gmail.com" method="post">
+                <p>
+                    <label for="name">Name</label><br>
+                    <input type="text" id="name" name="name"  placeholder="Enter your name"autocomplete="name" required>
+                </p>
+                <p>
+                    <label for="email">Email</label><br>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+                </p>
+                <p>
+                    <label for="message">Message</label><br>
+                    <textarea id="message" placeholder="write something" name="message" rows="6" required></textarea>
+                </p>
+                <button type="submit">Send message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Marks the end of the page and credits its owner. -->
+    <footer>
+        <p>&copy; 2026 SARBENG FAUSTINA. All rights reserved.</p>
+    </footer>
+</body>
+</html>
